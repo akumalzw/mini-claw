@@ -1,0 +1,30 @@
+{
+  "name": "mini-claw",
+  "version": "1.0.0",
+  "description": "🦞 OpenClaw 精简版 - 个人 AI 助手核心框架",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "mini-claw": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": [
+    "ai",
+    "assistant",
+    "chatbot",
+    "openclaw"
+  ],
+  "author": "akumalzw",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.0.0",
+    "openai": "^4.0.0",
+    "ws": "^8.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
